@@ -12,7 +12,7 @@ export default function Connect() {
           Hit Me Up
         </h2>
         <p className="mt-4 text-lg text-muted">
-          For now everything goes through Instagram — follows, DMs, mixes, and
+          For now everything goes through Instagram: follows, DMs, mixes, and
           updates.
         </p>
 

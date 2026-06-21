@@ -13,7 +13,7 @@ export default function About() {
           </h2>
           <div className="mt-6 space-y-4 text-lg leading-relaxed text-muted">
             <p>
-              Hi, I&apos;m <strong className="text-foreground">{artist.name}</strong> — a
+              Hi, I&apos;m <strong className="text-foreground">{artist.name}</strong>, a
               French DJ and producer now based in <strong className="text-foreground">Seoul</strong>.
               I&apos;m just getting started, spending most nights digging through
               dubstep, drum & bass, and future bass records in my bedroom.

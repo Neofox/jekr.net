@@ -17,7 +17,7 @@ export default function LatestDrop() {
           </h2>
           <p className="mt-4 max-w-2xl text-lg text-muted">
             Bedroom sessions are turning into proper mixes. The first JΞKR set
-            will land here first — follow along to catch it.
+            will land here first, so follow along to catch it.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
